@@ -383,10 +383,10 @@ These features are subject to change as the project evolves.
 * [x] Configure Tailwind CSS v4
 * [x] Configure shadcn/ui
 * [x] Configure Prettier
-* [ ] Configure ESLint
-* [ ] Establish project architecture
+* [x] Configure ESLint
+* [x] Establish project architecture
 
-### Phase 2 — Frontend
+<!-- ### Phase 2 — Frontend
 
 * [ ] Build application layout
 * [ ] Build navigation
@@ -395,27 +395,27 @@ These features are subject to change as the project evolves.
 * [ ] Build blog details
 * [ ] Build categories
 * [ ] Build search
-* [ ] Build responsive UI
+* [ ] Build responsive UI -->
 
-### Phase 3 — Backend
+<!-- ### Phase 3 — Backend
 
 * [ ] Initialize Node.js backend
 * [ ] Configure Express.js
 * [ ] Create REST API
 * [ ] Add error handling
 * [ ] Add request validation
-* [ ] Connect database
+* [ ] Connect database -->
 
-### Phase 4 — Database
+<!-- ### Phase 4 — Database
 
 * [ ] Design database schema
 * [ ] Create user model
 * [ ] Create blog model
 * [ ] Create category model
 * [ ] Create tag model
-* [ ] Create comment model
+* [ ] Create comment model -->
 
-### Phase 5 — Authentication
+<!-- ### Phase 5 — Authentication
 
 * [ ] Registration
 * [ ] Login
@@ -423,18 +423,18 @@ These features are subject to change as the project evolves.
 * [ ] Authentication
 * [ ] Authorization
 * [ ] Protected routes
-* [ ] Role-based access control
+* [ ] Role-based access control -->
 
-### Phase 6 — Blog Management
+<!-- ### Phase 6 — Blog Management
 
 * [ ] Create blog
 * [ ] Edit blog
 * [ ] Delete blog
 * [ ] Draft system
 * [ ] Publishing system
-* [ ] Image uploads
+* [ ] Image uploads -->
 
-### Phase 7 — Production
+<!-- ### Phase 7 — Production
 
 * [ ] Testing
 * [ ] Security review
@@ -444,13 +444,13 @@ These features are subject to change as the project evolves.
 * [ ] CI/CD
 * [ ] Production monitoring
 
----
+--- -->
 
-## 📸 Screenshots
+<!-- ## 📸 Screenshots
 
-Screenshots will be added as the UI is completed.
+Screenshots will be added as the UI is completed. -->
 
-### Home Page
+<!-- ### Home Page
 
 > Coming soon.
 
@@ -460,7 +460,7 @@ Screenshots will be added as the UI is completed.
 
 ### Admin Dashboard
 
-> Coming soon.
+> Coming soon. -->
 
 ---
 
